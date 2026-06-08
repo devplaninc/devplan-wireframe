@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>For Engineering Managers — Devplan (Wireframe)</title>
+<link rel="stylesheet" href="styles.css?v=4" />
+</head>
+<body data-nav="use-cases">
+
+<div id="site-nav"></div>
+
+<main>
+
+<!-- HERO (use-case layout: intro + framed window preview) -->
+<section class="hero hero--usecase">
+  <div class="container">
+    <div class="hero__intro">
+      <span class="eyebrow">For Engineering Managers</span>
+      <h1>Full visibility across your team's work. Without asking for it.</h1>
+      <p class="lead">Devplan gives engineering managers a live view of every project's health, surfaces blocked PRs and dependency risks before they escalate, and eliminates the coordination overhead that eats engineering time.</p>
+      <div class="btn-row"><a class="btn" href="coming-soon.html">Book a demo</a></div>
+      <nav class="persona-tabs" aria-label="Switch persona">
+        <a class="persona-tab" href="use-case-product-managers.html">Product Managers</a>
+        <a class="persona-tab persona-tab--active" href="use-case-engineering-managers.html">Engineering Managers</a>
+        <a class="persona-tab" href="use-case-senior-leaders.html">Senior Leaders</a>
+      </nav>
+    </div>
+    <div class="window mt-40">
+      <div class="window__bar">
+        <span class="window__dot"></span><span class="window__dot"></span><span class="window__dot"></span>
+        <span class="window__title">Devplan &mdash; Engineering Daily Pulse</span>
+      </div>
+      <div class="ph ph--dark">
+        <span class="ph__tag">Image &middot; EM Daily Pulse</span>
+        <div class="mockbrief">
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar mid"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar"></span><span class="bar short"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar mid"></span><span class="bar short"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar"></span></span></div>
+        </div>
+        <span class="ph__desc">Engineering manager Daily Pulse: 3 projects with health scores, 1 stalled PR flagged (22h blocked), 1 dependency risk, a scope increase on one feature.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE PROBLEM -->
+<section class="section section--light">
+  <div class="container">
+    <div class="section-head measure">
+      <span class="eyebrow">The problem</span>
+      <h2>You spend more time coordinating than building.</h2>
+    </div>
+    <ul class="pains">
+      <li>You find out about blocked PRs at standup, not when they get blocked</li>
+      <li>Scope changes happen without you knowing until it is too late</li>
+      <li>Dependency risks surface as emergencies, not early warnings</li>
+      <li>New engineers take weeks to understand why systems are built the way they are</li>
+      <li>Status meetings consume engineering time that should go to building</li>
+    </ul>
+    <div class="bigquote mt-40">
+      <p>&ldquo;There's a ton of tax in communicating cuts of the same information up and down the org.&rdquo;</p>
+      <div class="who">Marcus T., VP Product</div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW DEVPLAN SOLVES IT -->
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>Visibility that arrives automatically, not on request.</h2></div>
+    <div class="solutions">
+      <div class="solution"><div class="solution__label">Risk surfacing</div><div class="solution__body">Stalled PRs, dependency risks, and scope drift flagged in real time. You know about the blocker before it becomes a day-long escalation.</div></div>
+      <div class="solution"><div class="solution__label">Automated status</div><div class="solution__body">Requirement tracking and project health generated from commits and tickets. No engineer fills in a status doc. No manager chases for updates.</div></div>
+      <div class="solution"><div class="solution__label">Team context</div><div class="solution__body">Every architectural decision, code change, and scope call logged automatically. New engineers can understand the history of any system without tracking down the person who built it.</div></div>
+    </div>
+    <div class="ph mt-32">
+      <span class="ph__tag">Image &middot; EM workflow</span>
+      <span class="ph__icon"></span>
+      <span class="ph__desc">A risk alert card (PR blocked, dependency flagged, alert sent to Slack), then a daily pulse showing project health across 5 projects.</span>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES YOU WILL USE MOST -->
+<section class="section section--light">
+  <div class="container">
+    <div class="section-head"><h2>Features you will use most.</h2></div>
+    <div class="feat-list">
+      <a class="feat-item" href="product-auto-project-status.html"><h3>Auto Project Status</h3><p>Real-time project health across all active work. Requirements checked off automatically as commits land.</p></a>
+      <a class="feat-item" href="product-daily-pulse.html"><h3>Daily Pulse</h3><p>Your morning view of risks, blocked work, and team activity across every project.</p></a>
+      <a class="feat-item" href="product-ask-devplan.html"><h3>Ask Devplan</h3><p>Ask what is blocking a project. Ask why an architectural decision was made. Ask what changed last sprint across the team.</p></a>
+      <a class="feat-item" href="product-change-history.html"><h3>Change History</h3><p>Full history of any feature or system, including the decisions that shaped it.</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="section">
+  <div class="container">
+    <div class="bigquote">
+      <p>&ldquo;Holy hell this is slick. So much value-add, even in the first few minutes. Already have two teammates who want to use it.&rdquo;</p>
+      <div class="who">Jasper C., Product Leader, Beta Cohort</div>
+    </div>
+  </div>
+</section>
+
+<!-- BOTTOM CTA -->
+<section class="section section--dark cta">
+  <div class="container">
+    <h2>Visibility that arrives automatically.</h2>
+    <p class="sub">Setup takes less than 30 minutes.</p>
+    <div class="btn-row center"><a class="btn btn--ghost-light" href="coming-soon.html">Book a demo</a></div>
+  </div>
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script src="main.js?v=4"></script>
+</body>
+</html>

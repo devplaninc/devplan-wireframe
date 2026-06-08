@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Devplan — Connected product intelligence (Wireframe)</title>
+<link rel="stylesheet" href="styles.css?v=4" />
+</head>
+<body>
+
+<div id="site-nav"></div>
+
+<main>
+
+<!-- ============ 1. HERO ============ -->
+<section class="hero">
+  <div class="container">
+    <div class="hero__grid">
+      <div>
+        <h1>Connected product intelligence.</h1>
+        <p class="lead">What changed, what's at risk, what needs attention. Automatically surfaced before anyone thinks to ask.</p>
+        <div class="btn-row">
+          <a class="btn" href="coming-soon.html">Early access &rarr;</a>
+          <a class="btn btn--secondary" href="#how">See how it works</a>
+        </div>
+        <div class="trust-pills">
+          <span class="pill">Setup in under 30 minutes</span>
+          <span class="pill">Works with existing tools</span>
+        </div>
+      </div>
+
+      <!-- [MOTION: Hero animation] pulse assembles line by line -->
+      <div class="ph ph--dark ph--tall assemble">
+        <span class="ph__tag ph__tag--motion">Motion &middot; Hero</span>
+        <div class="mockbrief">
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar mid"></span><span class="bar short"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar"></span><span class="bar mid"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar mid"></span><span class="bar short"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar"></span><span class="bar short"></span></span></div>
+        </div>
+        <span class="ph__desc">Product screenshot fades in line by line as the pulse is assembled in real time — Status, Risks, Decisions populate sequentially (~3s).</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. LOGO BAR ============ -->
+<section class="section section--tight">
+  <div class="container">
+    <div class="logobar">
+      <span class="logobar__label">Trusted by product and engineering teams at</span>
+      <div class="logobar__logos">
+        <span class="logo-chip">Morgan Stanley</span>
+        <span class="logo-chip">8 Sleep</span>
+        <span class="logo-chip">Axiad</span>
+        <span class="logo-chip">Wealth Access</span>
+        <span class="logo-chip">Kivo Health</span>
+        <span class="logo-chip">One Link Health</span>
+        <span class="logo-chip">First Delivery</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. THE PROBLEM ============ -->
+<section class="section section--light">
+  <div class="container">
+    <div class="section-head measure">
+      <span class="eyebrow">The problem</span>
+      <h2>AI accelerated execution. Not alignment.</h2>
+      <p class="lead mt-16">Status reports. Sync meetings. Alignment docs. Slack threads that go on forever. Work about work is eating your team's time. We think that era is ending.</p>
+    </div>
+    <div class="cards-3 reveal-stagger">
+      <div class="quote-card"><span class="mark-lg">&ldquo;</span><p>If we had a system that flowed information consistently across everyone, I'd be a very rich person.</p><div class="who">Sarathi B., CTO</div></div>
+      <div class="quote-card"><span class="mark-lg">&ldquo;</span><p>There's a ton of tax in communicating cuts of the same information up and down the org.</p><div class="who">Marcus T., VP Product</div></div>
+      <div class="quote-card"><span class="mark-lg">&ldquo;</span><p>The gap between roadmap commitments and actual delivery keeps getting harder to track.</p><div class="who">Priya N., Engineering Director</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. BEFORE / AFTER ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head measure"><h2>Stop chasing context. Save 10&ndash;14 hours per person, per week.</h2></div>
+    <div class="beforeafter">
+      <div class="ba-col ba-col--without">
+        <div class="ba-col__head">Without Devplan</div>
+        <ul>
+          <li>Stale docs nobody trusts</li>
+          <li>Context buried across a dozen tools</li>
+          <li>Builders interrupted for questions and status</li>
+          <li>Risks that surface too late</li>
+          <li>Massive token spend to answer basic questions</li>
+        </ul>
+      </div>
+      <div class="ba-col ba-col--with">
+        <div class="ba-col__head">With Devplan</div>
+        <ul>
+          <li>Live context everyone can rely on</li>
+          <li>A single source of product truth for people and agents</li>
+          <li>Instant answers without burning your team's time</li>
+          <li>Problems caught before they are blockers</li>
+          <li>Fast, token-efficient AI answers from pre-compiled signals</li>
+        </ul>
+      </div>
+    </div>
+    <div class="ph mt-32">
+      <span class="ph__tag">Image &middot; Before / After</span>
+      <span class="ph__icon"></span>
+      <span class="ph__desc">Two-column visual. Left: a Slack thread of people asking for status updates. Right: a Devplan Daily Pulse answering those questions automatically.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. FEATURES BENTO ============ -->
+<section class="section section--light" id="how">
+  <div class="container">
+    <div class="section-head measure">
+      <span class="eyebrow">The product</span>
+      <h2>Four ways Devplan saves your team time.</h2>
+    </div>
+    <div class="bento reveal-stagger">
+      <div class="bento-cell">
+        <span class="cell-label">Daily Pulse</span>
+        <h3>Everything you and your team need to know.</h3>
+        <p class="body-text">A daily pulse tailored to your role — risks, project updates, product changes, and key conversations.</p>
+        <div class="ph ph--sm">
+          <span class="ph__tag">Image</span>
+          <span class="ph__desc">Morning pulse UI with three role-specific sections for a PM: issue flagged on Auth redesign, launch delay identified, customer feedback on new feature.</span>
+        </div>
+        <a class="cell-link" href="product-daily-pulse.html">Learn more</a>
+      </div>
+      <div class="bento-cell bento-cell--dark">
+        <span class="cell-label">Automated Project Status</span>
+        <h3>Status generated from commits, meetings, and tickets.</h3>
+        <p class="body-text">Checks off requirements, surfaces risks, and delivers daily project updates without anyone writing a single status update.</p>
+        <div class="ph ph--dark ph--sm">
+          <span class="ph__tag">Image</span>
+          <span class="ph__desc">Project status card: auto-checked requirements, a risk flag on a project, and a delivery confidence score.</span>
+        </div>
+        <a class="cell-link" href="product-auto-project-status.html">Learn more</a>
+      </div>
+      <div class="bento-cell">
+        <span class="cell-label">Ask Devplan</span>
+        <h3>Ask anything about your projects and product.</h3>
+        <p class="body-text">Available via Slack, MCP, and Devplan. Answers grounded in real organizational context, not hallucinated summaries.</p>
+        <div class="ph ph--sm">
+          <span class="ph__tag">Image</span>
+          <span class="ph__desc">Chat: &ldquo;What changed on the billing feature this week?&rdquo; with a structured answer from 3 commits, 1 meeting, 2 ticket updates. Shows citations.</span>
+        </div>
+        <a class="cell-link" href="product-ask-devplan.html">Learn more</a>
+      </div>
+      <div class="bento-cell bento-cell--dark">
+        <span class="cell-label">Change History</span>
+        <h3>A complete record of decisions, code changes, and feature updates.</h3>
+        <p class="body-text">Every decision traceable back to source. Context that does not disappear across tools, teams, or time.</p>
+        <div class="ph ph--dark ph--sm">
+          <span class="ph__tag">Image</span>
+          <span class="ph__desc">Timeline view showing multiple days of history, each entry links to its evidence (Slack thread, commit, ticket).</span>
+        </div>
+        <a class="cell-link" href="product-change-history.html">Learn more</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. WEAVER ============ -->
+<section class="section section--dark">
+  <div class="container">
+    <div class="section-head measure">
+      <span class="eyebrow">Weaver</span>
+      <h2>Persistent team-wide knowledge graph.</h2>
+    </div>
+    <p class="body-text mt-8 measure">Weaver continuously captures and connects product signals across your organization into a persistent knowledge graph. Every code change, meeting, discussion, ticket, and decision remains traceable back to source.</p>
+
+    <!-- [MOTION: Weaver graphic] single circle -->
+    <div class="ph ph--dark ph--tall mt-32">
+      <span class="ph__tag ph__tag--motion">Motion &middot; Weaver graph</span>
+      <div class="weaver-circle"><span>Weaver</span></div>
+      <span class="ph__desc">Turns code, conversations, tickets, docs, and company context into a continuously evolving map of your product, priorities, and execution. Inputs draw into the central Weaver node, which pulses, then lines draw out to each output one at a time (~3s).</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. COMPARISON ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head measure">
+      <h2>3.5&times; cheaper, 2&times; faster than DIY with Claude or Codex.</h2>
+      <p class="lead mt-16">Connecting Claude or Codex to your data sources gives you a chatbot. Devplan gives you a brain — persistent memory, multi-user awareness, and organizational context that compounds over time.</p>
+    </div>
+    <table class="ctable">
+      <thead>
+        <tr>
+          <th scope="col" class="ctable__cap">Capability</th>
+          <th scope="col" class="ctable__diy">&ldquo;DIY&rdquo; w/ Claude, Codex etc.</th>
+          <th scope="col" class="ctable__dp">Devplan + Weaver</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row" class="ctable__cap">Insights &amp; Answers</th>
+          <td class="ctable__diy">Requires prompting each time and manually piecing patterns together across tools</td>
+          <td class="ctable__dp">Proactively surfaces top risks, opportunities, blockers and trends across code, tickets, docs, feedback, conversations</td>
+        </tr>
+        <tr>
+          <th scope="row" class="ctable__cap">Historical Memory</th>
+          <td class="ctable__diy">Session-based workflows with no durable team-wide memory</td>
+          <td class="ctable__dp">Persistent team-wide product history: what changed, why, by whom, decisions made</td>
+        </tr>
+        <tr>
+          <th scope="row" class="ctable__cap">Team Consistency</th>
+          <td class="ctable__diy">Individual workflows and output vary widely by user and skill</td>
+          <td class="ctable__dp">Shared approach and data across PM, Eng, Design, and Leadership</td>
+        </tr>
+        <tr>
+          <th scope="row" class="ctable__cap">Setup &amp; Maintenance</th>
+          <td class="ctable__diy">Constant prompt tuning, workflow upkeep, and manual monitoring</td>
+          <td class="ctable__dp">One-time centralized integrations, ongoing maintenance and updates</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ 8. SOCIAL PROOF ============ -->
+<section class="section section--light">
+  <div class="container">
+    <div class="section-head measure">
+      <span class="eyebrow">Social proof</span>
+      <h2>Teams report eliminating coordination overhead.</h2>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="stat__num">10&ndash;15 hrs</div><div class="stat__label">Surveyed users report saving 10&ndash;15 hrs per week. Engineers and PMs get that time back for work that actually moves the product forward.</div></div>
+      <div class="stat"><div class="stat__num">30 min</div><div class="stat__label">To go live. No migrations, no process overhaul, no new workflows required.</div></div>
+    </div>
+    <div class="bigquote mt-40">
+      <p>&ldquo;Holy hell this is slick. So much value-add, even in the first few minutes.&rdquo;</p>
+      <div class="who">Jasper C., Product Leader, Beta Cohort</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9. INTEGRATIONS ============ -->
+<section class="section">
+  <div class="container center">
+    <p class="lead measure center">Works with the tools your team already uses. No behavior change required.</p>
+    <div class="integrations mt-32">
+      <span class="int-pill"><span class="dot"></span>GitHub</span>
+      <span class="int-pill"><span class="dot"></span>Linear</span>
+      <span class="int-pill"><span class="dot"></span>Jira</span>
+      <span class="int-pill"><span class="dot"></span>Notion</span>
+      <span class="int-pill"><span class="dot"></span>Slack</span>
+      <span class="int-pill"><span class="dot"></span>Zoom</span>
+      <span class="int-pill"><span class="dot"></span>Claude / MCP</span>
+      <span class="int-pill"><span class="dot"></span>and more</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10. BOTTOM CTA ============ -->
+<section class="section section--dark cta">
+  <div class="container">
+    <h2>Stay in sync. Automatically.</h2>
+    <p class="sub">Launching June 2026. Onboarding in waves.</p>
+    <div class="btn-row center"><a class="btn btn--ghost-light" href="coming-soon.html">Early access &rarr;</a></div>
+  </div>
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script src="main.js?v=4"></script>
+</body>
+</html>

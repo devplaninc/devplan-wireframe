@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Change History — Devplan (Wireframe)</title>
+<link rel="stylesheet" href="styles.css?v=4" />
+</head>
+<body data-nav="product">
+
+<div id="site-nav"></div>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero__grid">
+      <div>
+        <span class="eyebrow">Change History</span>
+        <h1>A complete record of every decision, code change, and feature update. Traceable back to source.</h1>
+        <p class="lead">Change History is the living history of your product. Every decision captured, every change logged, every update linked to the commit, ticket, or conversation that caused it.</p>
+        <div class="btn-row"><a class="btn" href="coming-soon.html">Book a demo</a></div>
+      </div>
+      <div class="ph ph--dark ph--tall assemble">
+        <span class="ph__tag ph__tag--motion">Motion &middot; Hero</span>
+        <div class="mockbrief">
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar mid"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar short"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar mid"></span></span></div>
+        </div>
+        <span class="ph__desc">Timeline of &ldquo;Auth Redesign&rdquo; — spec written, design approved, descope decision, code merged, shipped to 10%. Entries slide in top to bottom; source links pulse to show they're clickable.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENTO -->
+<section class="section section--light">
+  <div class="container">
+    <div class="section-head measure">
+      <span class="eyebrow">What it does</span>
+      <h2>The living history of your product.</h2>
+    </div>
+    <div class="bento reveal-stagger">
+      <div class="bento-cell bento-cell--wide">
+        <span class="cell-label">Decision capture</span>
+        <h3>Why did we build this? Now you can find out.</h3>
+        <p class="body-text">Change History automatically captures decisions from Slack threads, meeting notes, and tickets. No manual documentation required. When someone asks why a choice was made six months ago, the answer is searchable.</p>
+        <div class="ph ph--sm mt-8">
+          <span class="ph__tag">Image &middot; Decision capture</span>
+          <span class="ph__desc">A decision card: &ldquo;Decided to descope CSV export from v1. Reason: scope risk. Source: Slack #product-eng, Nov 12&rdquo; — with a link to the original thread.</span>
+        </div>
+      </div>
+      <div class="bento-cell bento-cell--dark">
+        <span class="cell-label">Code change log</span>
+        <h3>Every commit connected to its product context.</h3>
+        <p class="body-text">Commits are linked to the tickets, specs, and decisions they fulfill. Not just a git log. A product log.</p>
+        <div class="ph ph--dark ph--sm">
+          <span class="ph__tag">Image &middot; Code change entry</span>
+          <span class="ph__desc">A changelog entry: commit SHA, author, linked ticket, and the spec requirement it satisfies. One row, all context.</span>
+        </div>
+      </div>
+      <div class="bento-cell bento-cell--dark">
+        <span class="cell-label">Feature area updates</span>
+        <h3>See how any feature area has evolved over time.</h3>
+        <p class="body-text">Filter by feature area to see every change, decision, and update in one view. Useful for onboarding, audits, and understanding why the product is the way it is.</p>
+        <div class="ph ph--dark ph--sm">
+          <span class="ph__tag">Image &middot; Feature area view</span>
+          <span class="ph__desc">Filtered &ldquo;Payments&rdquo; view: 3 months of activity — 12 commits, 4 decisions, 2 scope changes, 1 customer escalation that drove a priority change.</span>
+        </div>
+      </div>
+      <div class="bento-cell bento-cell--wide">
+        <span class="cell-label">Onboarding accelerator</span>
+        <h3>New hires get context on day one.</h3>
+        <p class="body-text">Instead of tribal knowledge transferred over weeks, new team members can search Change History to understand any feature's history, the decisions behind it, and who to talk to.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">How it works</span></div>
+    <div class="steps reveal-stagger">
+      <div class="step"><div class="step__num">1</div><h3>Weaver monitors your tools</h3><p>Slack, GitHub, Linear, Jira, Notion, and meetings indexed continuously.</p></div>
+      <div class="step"><div class="step__num">2</div><h3>Decisions and changes captured</h3><p>Turned into a living product map. No tagging required — Weaver identifies decisions and links changes to their context.</p></div>
+      <div class="step"><div class="step__num">3</div><h3>Searchable and browsable</h3><p>Filter by feature area, time period, person, or signal type. Every entry links to its original source.</p></div>
+    </div>
+    <div class="ph mt-32">
+      <span class="ph__tag">Image &middot; Search interface</span>
+      <span class="ph__icon"></span>
+      <span class="ph__desc">Search bar with query &ldquo;auth redesign descope&rdquo;. Results show 3 relevant entries from different tools, ranked by relevance.</span>
+    </div>
+  </div>
+</section>
+
+<!-- POWERED BY WEAVER -->
+<section class="section section--dark">
+  <div class="container">
+    <div class="measure">
+      <span class="eyebrow">Powered by Weaver</span>
+      <h3 style="font-size:1.6rem">Context that does not disappear.</h3>
+      <p class="body-text mt-16">Most organizational context lives in someone's head or a Slack thread that scrolls away. Weaver captures it continuously so the history of your product is always available, always accurate, always linked to source.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RELATED -->
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>Related features</h2></div>
+    <div class="related">
+      <a class="related-card" href="product-daily-pulse.html"><h3>Daily Pulse</h3><p>Key changes from Change History surfaced in your morning pulse.</p><span class="arrow">Learn more</span></a>
+      <a class="related-card" href="product-ask-devplan.html"><h3>Ask Devplan</h3><p>Ask questions about anything in the Change History.</p><span class="arrow">Learn more</span></a>
+      <a class="related-card" href="product-auto-project-status.html"><h3>Auto Project Status</h3><p>Project health built on top of the same activity log.</p><span class="arrow">Learn more</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- BOTTOM CTA -->
+<section class="section section--dark cta">
+  <div class="container">
+    <h2>Your product's complete history, automatically maintained.</h2>
+    <p class="sub">Setup takes less than 30 minutes.</p>
+    <div class="btn-row center"><a class="btn btn--ghost-light" href="coming-soon.html">Book a demo</a></div>
+  </div>
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script src="main.js?v=4"></script>
+</body>
+</html>

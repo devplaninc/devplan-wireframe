@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>For Product Managers — Devplan (Wireframe)</title>
+<link rel="stylesheet" href="styles.css?v=4" />
+</head>
+<body data-nav="use-cases">
+
+<div id="site-nav"></div>
+
+<main>
+
+<!-- HERO (use-case layout: intro + framed window preview) -->
+<section class="hero hero--usecase">
+  <div class="container">
+    <div class="hero__intro">
+      <span class="eyebrow">For Product Managers</span>
+      <h1>Always know where your roadmap stands versus reality.</h1>
+      <p class="lead">Devplan gives product managers a live view of plan versus actual, captures decisions automatically, and surfaces drift before it becomes a missed commitment. Less time chasing status. More time making decisions.</p>
+      <div class="btn-row"><a class="btn" href="coming-soon.html">Book a demo</a></div>
+      <nav class="persona-tabs" aria-label="Switch persona">
+        <a class="persona-tab persona-tab--active" href="use-case-product-managers.html">Product Managers</a>
+        <a class="persona-tab" href="use-case-engineering-managers.html">Engineering Managers</a>
+        <a class="persona-tab" href="use-case-senior-leaders.html">Senior Leaders</a>
+      </nav>
+    </div>
+    <div class="window mt-40">
+      <div class="window__bar">
+        <span class="window__dot"></span><span class="window__dot"></span><span class="window__dot"></span>
+        <span class="window__title">Devplan &mdash; PM Daily Pulse</span>
+      </div>
+      <div class="ph ph--dark">
+        <span class="ph__tag">Image &middot; PM Daily Pulse</span>
+        <div class="mockbrief">
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar mid"></span><span class="bar short"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar"></span><span class="bar mid"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar mid"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar"></span><span class="bar short"></span></span></div>
+        </div>
+        <span class="ph__desc">PM-specific Daily Pulse: roadmap drift flagged on 2 features, a decision captured from Slack, a customer feedback trend on search, one requirement newly satisfied.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE PROBLEM -->
+<section class="section section--light">
+  <div class="container">
+    <div class="section-head measure">
+      <span class="eyebrow">The problem</span>
+      <h2>The gap between what was planned and what shipped keeps getting harder to track.</h2>
+    </div>
+    <ul class="pains">
+      <li>Specs written in Notion drift from what actually gets built</li>
+      <li>You find out about scope changes after the fact, not before</li>
+      <li>Decision context lives in Slack threads that scroll away</li>
+      <li>You spend half your week asking engineers for status</li>
+      <li>Customer signals sit in support tickets nobody checks</li>
+    </ul>
+    <div class="bigquote mt-40">
+      <p>&ldquo;The gap between roadmap commitments and actual delivery keeps getting harder to track.&rdquo;</p>
+      <div class="who">Priya N., Engineering Director</div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW DEVPLAN SOLVES IT -->
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>Plan versus actual, surfaced automatically.</h2></div>
+    <div class="solutions">
+      <div class="solution"><div class="solution__label">Drift detection</div><div class="solution__body">Devplan continuously compares what was planned against what was actually shipped. When reality diverges from the spec, you know immediately, not at the sprint review.</div></div>
+      <div class="solution"><div class="solution__label">Decision capture</div><div class="solution__body">Decisions made in Slack threads and meetings are captured automatically and linked to the features they affect. Six months later, you can still find out why.</div></div>
+      <div class="solution"><div class="solution__label">Customer signals</div><div class="solution__body">Support tickets, feedback threads, and customer conversations are indexed alongside your product activity. Your Daily Pulse surfaces trends before they become escalations.</div></div>
+    </div>
+    <div class="ph mt-32">
+      <span class="ph__tag">Image &middot; PM workflow</span>
+      <span class="ph__icon"></span>
+      <span class="ph__desc">Three-panel visual: spec in Notion, code merged in GitHub, and a Devplan drift report linking the two and flagging a gap.</span>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES YOU WILL USE MOST -->
+<section class="section section--light">
+  <div class="container">
+    <div class="section-head"><h2>Features you will use most.</h2></div>
+    <div class="feat-list">
+      <a class="feat-item" href="product-daily-pulse.html"><h3>Daily Pulse</h3><p>Your morning view of plan versus actual, risks flagged, and decisions captured. Tailored to your projects.</p></a>
+      <a class="feat-item" href="product-change-history.html"><h3>Change History</h3><p>The complete history of every feature. Searchable by decision, change, or time period.</p></a>
+      <a class="feat-item" href="product-ask-devplan.html"><h3>Ask Devplan</h3><p>Ask why something was built a certain way. Ask what changed last sprint. Ask what customers are saying about a feature.</p></a>
+      <a class="feat-item" href="product-auto-project-status.html"><h3>Auto Project Status</h3><p>Delivery confidence scores and requirement tracking so you know where each project actually stands.</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="section">
+  <div class="container">
+    <div class="bigquote">
+      <p>&ldquo;If we had a system that flowed information consistently across everyone, I'd be a very rich man.&rdquo;</p>
+      <div class="who">Sarathi B., CTO</div>
+    </div>
+  </div>
+</section>
+
+<!-- BOTTOM CTA -->
+<section class="section section--dark cta">
+  <div class="container">
+    <h2>Always know where your roadmap stands.</h2>
+    <p class="sub">Setup takes less than 30 minutes.</p>
+    <div class="btn-row center"><a class="btn btn--ghost-light" href="coming-soon.html">Book a demo</a></div>
+  </div>
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script src="main.js?v=4"></script>
+</body>
+</html>

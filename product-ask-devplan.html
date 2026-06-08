@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ask Devplan — Devplan (Wireframe)</title>
+<link rel="stylesheet" href="styles.css?v=4" />
+</head>
+<body data-nav="product">
+
+<div id="site-nav"></div>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero__grid">
+      <div>
+        <span class="eyebrow">Ask Devplan</span>
+        <h1>Ask anything about your product. Get evidence-based answers grounded in what actually happened.</h1>
+        <p class="lead">Ask Devplan understands your codebase, tickets, meetings, delivery history, and product decisions. Available for humans and AI agents via Slack, MCP, and Devplan.</p>
+        <div class="btn-row"><a class="btn" href="coming-soon.html">Book a demo</a></div>
+      </div>
+      <div class="ph ph--dark ph--tall assemble">
+        <span class="ph__tag ph__tag--motion">Motion &middot; Hero</span>
+        <div class="mockbrief">
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar short"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar"></span><span class="bar mid"></span><span class="bar short"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar mid"></span></span></div>
+        </div>
+        <span class="ph__desc">A question types into the chat input, then the answer streams in word by word with citation tags appearing inline as each source is referenced.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENTO -->
+<section class="section section--light">
+  <div class="container">
+    <div class="section-head measure">
+      <span class="eyebrow">What it does</span>
+      <h2>One interface for humans and agents.</h2>
+    </div>
+    <div class="bento reveal-stagger">
+      <div class="bento-cell bento-cell--wide">
+        <span class="cell-label">Built for humans and agents</span>
+        <h3>Ask in natural language. Or wire it into your agent workflow.</h3>
+        <p class="body-text">Ask Devplan works for a PM checking on a project in Slack, and for an AI agent querying product context via MCP as part of an automated workflow. Same interface, same answers.</p>
+        <div class="ph ph--sm mt-8">
+          <span class="ph__tag">Image &middot; Dual usage</span>
+          <span class="ph__desc">Split visual — left: a Slack conversation with a human asking a question. Right: an MCP call structure in a code snippet. Both return the same structured answer.</span>
+        </div>
+      </div>
+      <div class="bento-cell bento-cell--dark">
+        <span class="cell-label">Available everywhere</span>
+        <h3>Slack, MCP, and Devplan.</h3>
+        <p class="body-text">Ask questions where you already work. No context switching. Slack users get threaded answers. MCP users get structured responses. Devplan users get a full chat interface with history.</p>
+        <div class="ph ph--dark ph--sm">
+          <span class="ph__tag">Image</span>
+          <span class="ph__desc">Three small screenshots stacked: Slack DM answer, MCP JSON response, Devplan chat UI.</span>
+        </div>
+      </div>
+      <div class="bento-cell bento-cell--dark">
+        <span class="cell-label">Answers with citations</span>
+        <h3>Every answer traceable back to source.</h3>
+        <p class="body-text">Ask Devplan does not hallucinate. Every claim in an answer is linked to the commit, ticket, meeting, or doc it came from. High confidence — or it says so.</p>
+        <div class="ph ph--dark ph--sm">
+          <span class="ph__tag">Image</span>
+          <span class="ph__desc">A single answer with three inline citation tags, each clickable, showing the source preview on hover.</span>
+        </div>
+      </div>
+      <div class="bento-cell bento-cell--wide">
+        <span class="cell-label">3&times; cheaper than direct MCP queries</span>
+        <h3>More efficient than querying Claude directly.</h3>
+        <p class="body-text">Ask Devplan is 3&times; cheaper than MCP queries with Claude and 2&times; faster on response generation because Weaver pre-indexes your context rather than fetching it at query time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">How it works</span></div>
+    <div class="steps reveal-stagger">
+      <div class="step"><div class="step__num">1</div><h3>You ask a question</h3><p>In natural language, via Slack, MCP, or Devplan.</p></div>
+      <div class="step"><div class="step__num">2</div><h3>Weaver retrieves context</h3><p>Searches across your connected tools and surfaces the most relevant signals.</p></div>
+      <div class="step"><div class="step__num">3</div><h3>Answer delivered with citations</h3><p>Structured, specific, grounded in your actual org context.</p></div>
+    </div>
+    <div class="ph mt-32">
+      <span class="ph__tag">Image &middot; Query flow</span>
+      <span class="ph__icon"></span>
+      <span class="ph__desc">Question &gt; Weaver retrieval layer &gt; sources pulled &gt; answer assembled. Clean horizontal flow.</span>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT TO ASK -->
+<section class="section section--light">
+  <div class="container">
+    <div class="section-head measure"><span class="eyebrow">Example queries</span><h2>What to ask.</h2></div>
+    <div class="query-list">
+      <div class="query-chip">What changed on the billing feature this week?</div>
+      <div class="query-chip">Why did we decide to descope the CSV export?</div>
+      <div class="query-chip">What is blocking the auth redesign?</div>
+      <div class="query-chip">What are customers saying about search?</div>
+      <div class="query-chip">Which PRs have been stalled for more than 24 hours?</div>
+      <div class="query-chip">What did we ship in the last two sprints?</div>
+    </div>
+  </div>
+</section>
+
+<!-- POWERED BY WEAVER -->
+<section class="section section--dark">
+  <div class="container">
+    <div class="measure">
+      <span class="eyebrow">Powered by Weaver</span>
+      <h3 style="font-size:1.6rem">Persistent cross-system memory.</h3>
+      <p class="body-text mt-16">Unlike a one-off search, Weaver maintains a continuously updated context graph across all your tools. Ask Devplan answers are only as good as the memory behind them.</p>
+    </div>
+    <div class="stats mt-32">
+      <div class="stat"><div class="stat__num">3&times; cheaper</div><div class="stat__label">Than MCP queries with Claude.</div></div>
+      <div class="stat"><div class="stat__num">2&times; faster</div><div class="stat__label">Response generation.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- RELATED -->
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>Related features</h2></div>
+    <div class="related">
+      <a class="related-card" href="product-daily-pulse.html"><h3>Daily Pulse</h3><p>Your answers, proactively delivered each morning.</p><span class="arrow">Learn more</span></a>
+      <a class="related-card" href="product-auto-project-status.html"><h3>Auto Project Status</h3><p>Automated project health without asking.</p><span class="arrow">Learn more</span></a>
+      <a class="related-card" href="product-change-history.html"><h3>Change History</h3><p>Browse the full record of decisions and changes.</p><span class="arrow">Learn more</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- BOTTOM CTA -->
+<section class="section section--dark cta">
+  <div class="container">
+    <h2>Answers grounded in what actually happened.</h2>
+    <p class="sub">Setup takes less than 30 minutes.</p>
+    <div class="btn-row center"><a class="btn btn--ghost-light" href="coming-soon.html">Book a demo</a></div>
+  </div>
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script src="main.js?v=4"></script>
+</body>
+</html>

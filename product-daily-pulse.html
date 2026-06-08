@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Daily Pulse — Devplan (Wireframe)</title>
+<link rel="stylesheet" href="styles.css?v=4" />
+</head>
+<body data-nav="product">
+
+<div id="site-nav"></div>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="container">
+    <div class="hero__grid">
+      <div>
+        <span class="eyebrow">Daily Pulse</span>
+        <h1>Everything you and your team needs to know. Every morning. No assembly required.</h1>
+        <p class="lead">Devplan understands your commits, tickets, meetings, and Slack, then delivers a personalized briefing to each person on your team based on their role. No meetings. No status docs.</p>
+        <div class="btn-row"><a class="btn" href="coming-soon.html">Book a demo</a></div>
+      </div>
+      <!-- [MOTION: Hero] pulse populates section by section -->
+      <div class="ph ph--dark ph--tall assemble">
+        <span class="ph__tag ph__tag--motion">Motion &middot; Hero</span>
+        <div class="mockbrief">
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar mid"></span><span class="bar short"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar"></span><span class="bar mid"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar mid"></span><span class="bar short"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar"></span><span class="bar short"></span></span></div>
+        </div>
+        <span class="ph__desc">Full Daily Pulse addressed to a PM — Project Health, Risks, Customer Signals, Decisions — each section types in on load (~2s).</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BENTO: KEY CAPABILITIES ============ -->
+<section class="section section--light">
+  <div class="container">
+    <div class="section-head measure">
+      <span class="eyebrow">What it does</span>
+      <h2>The right context for each person, automatically.</h2>
+    </div>
+    <div class="bento reveal-stagger">
+      <div class="bento-cell bento-cell--wide">
+        <span class="cell-label">Role-specific delivery</span>
+        <h3>Nobody gets noise. Nobody misses signal.</h3>
+        <p class="body-text">Executives, PMs, engineers, and leadership teams each receive a different cut of the same live knowledge graph, configured automatically based on their role.</p>
+        <ul class="role-list">
+          <li>Product Managers: plan vs. actual drift, blockers, customer feedback</li>
+          <li>Engineering Managers: stalled PRs, scope changes, misalignments</li>
+          <li>Senior Leaders: launch risk, cross-team status, revenue impact</li>
+        </ul>
+        <div class="ph ph--sm mt-8">
+          <span class="ph__tag">Image &middot; Role comparison</span>
+          <span class="ph__desc">Three pulse cards side by side — &ldquo;PM view&rdquo;, &ldquo;Engineering view&rdquo;, &ldquo;Exec view&rdquo; — each showing different content pulled from the same project.</span>
+        </div>
+      </div>
+      <div class="bento-cell bento-cell--dark">
+        <span class="cell-label">No manual input</span>
+        <h3>Weaver assembles it. You just read it.</h3>
+        <p class="body-text">Nobody attends a standup. Nobody fills a status doc. Weaver continuously indexes your tools and assembles the pulse from live signals overnight.</p>
+        <div class="ph ph--dark ph--sm">
+          <span class="ph__tag">Image</span>
+          <span class="ph__desc">Small diagram: tools on left &rarr; Weaver &rarr; daily pulse delivered at 8am.</span>
+        </div>
+      </div>
+      <div class="bento-cell">
+        <span class="cell-label">Delivered your way</span>
+        <h3>Slack, email, or in-app. Your choice.</h3>
+        <p class="body-text">The pulse arrives wherever your team already starts their day. No new app to open unless you want to.</p>
+        <div class="tag-row"><span class="tag">Slack</span><span class="tag">Email</span><span class="tag">In-app</span></div>
+      </div>
+      <div class="bento-cell bento-cell--dark bento-cell--wide">
+        <span class="cell-label">Covers the full stack</span>
+        <h3>Projects, product, customers, and team conversations in one pulse.</h3>
+        <p class="body-text">Most status tools show you tickets. Devplan connects what is in your roadmap, what is being discussed in Slack, what customers are saying, and what actually shipped — so your pulse reflects the full picture.</p>
+        <div class="ph ph--dark ph--sm">
+          <span class="ph__tag">Image</span>
+          <span class="ph__desc">A pulse with four sections, each sourced from a different tool: project update (Linear), customer signal (support), team flag (Slack), shipped feature (GitHub). Source labels visible.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">How it works</span></div>
+    <div class="steps reveal-stagger">
+      <div class="step"><div class="step__num">1</div><h3>Weaver ingests signals</h3><p>Commits, tickets, meetings, Slack threads, and docs continuously indexed into the knowledge graph.</p></div>
+      <div class="step"><div class="step__num">2</div><h3>Pulse assembled per role</h3><p>Weaver routes the right context to the right person. No configuration, no templates to maintain.</p></div>
+      <div class="step"><div class="step__num">3</div><h3>Delivered every morning</h3><p>Via Slack or email. Ready before your team's first meeting of the day.</p></div>
+    </div>
+    <div class="ph mt-32">
+      <span class="ph__tag ph__tag--motion">Motion &middot; 3-step flow</span>
+      <span class="ph__icon"></span>
+      <span class="ph__desc">Horizontal flow — tool icons &gt; Weaver node &gt; role-split output (three paths). Each step animates in left to right; connecting lines draw in after each node.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POWERED BY WEAVER ============ -->
+<section class="section section--dark">
+  <div class="container">
+    <div class="measure">
+      <span class="eyebrow">Powered by Weaver</span>
+      <h3 style="font-size:1.6rem">Persistent memory, not a summary.</h3>
+      <p class="body-text mt-16">Generic AI tools summarize what you paste in. Weaver builds a knowledge graph that compounds over time so your pulse reflects what is actually happening, not just what someone remembered to share.</p>
+    </div>
+    <div class="stats mt-32">
+      <div class="stat"><div class="stat__num">10&ndash;15 hrs</div><div class="stat__label">Saved per week, per person.</div></div>
+      <div class="stat"><div class="stat__num">30 min</div><div class="stat__label">To go live. No new workflows.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RELATED FEATURES ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>Related features</h2></div>
+    <div class="related">
+      <a class="related-card" href="product-ask-devplan.html"><h3>Ask Devplan</h3><p>Dig deeper into anything from your daily pulse via Slack or MCP.</p><span class="arrow">Learn more</span></a>
+      <a class="related-card" href="product-auto-project-status.html"><h3>Auto Project Status</h3><p>The automated status layer that feeds your daily pulse.</p><span class="arrow">Learn more</span></a>
+      <a class="related-card" href="product-change-history.html"><h3>Change History</h3><p>The full record behind every daily pulse item.</p><span class="arrow">Learn more</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOTTOM CTA ============ -->
+<section class="section section--dark cta">
+  <div class="container">
+    <h2>Your team's morning briefing, assembled automatically.</h2>
+    <p class="sub">Setup takes less than 30 minutes.</p>
+    <div class="btn-row center"><a class="btn btn--ghost-light" href="coming-soon.html">Book a demo</a></div>
+  </div>
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script src="main.js?v=4"></script>
+</body>
+</html>

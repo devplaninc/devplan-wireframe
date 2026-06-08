@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Auto Project Status — Devplan (Wireframe)</title>
+<link rel="stylesheet" href="styles.css?v=4" />
+</head>
+<body data-nav="product">
+
+<div id="site-nav"></div>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero__grid">
+      <div>
+        <span class="eyebrow">Auto Project Status</span>
+        <h1>Status updates generated automatically. Risks surfaced before they become blockers.</h1>
+        <p class="lead">Auto Project Status reads your commits, tickets, and meeting notes to check off requirements, flag risks, and deliver daily project health updates. Nobody writes a status report.</p>
+        <div class="btn-row"><a class="btn" href="coming-soon.html">Book a demo</a></div>
+      </div>
+      <div class="ph ph--dark ph--tall assemble">
+        <span class="ph__tag ph__tag--motion">Motion &middot; Hero</span>
+        <div class="mockbrief">
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar mid"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar short"></span></span></div>
+          <div class="mockline"><span class="ico"></span><span class="barwrap"><span class="bar mid"></span><span class="bar short"></span></span></div>
+        </div>
+        <span class="ph__desc">Project status dashboard — requirements checklist items check off one by one as if read in real time, then a risk badge (&ldquo;PR blocked 18h&rdquo;) fades in.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENTO -->
+<section class="section section--light">
+  <div class="container">
+    <div class="section-head measure">
+      <span class="eyebrow">What it does</span>
+      <h2>Project health, generated from the work itself.</h2>
+    </div>
+    <div class="bento reveal-stagger">
+      <div class="bento-cell bento-cell--wide">
+        <span class="cell-label">Requirements tracking</span>
+        <h3>Acceptance criteria checked off automatically.</h3>
+        <p class="body-text">Connect your tickets and your code. When a commit lands that satisfies a requirement, Weaver checks it off. No manual update. No forgotten items.</p>
+        <div class="ph ph--sm mt-8">
+          <span class="ph__tag">Image &middot; Requirements checklist</span>
+          <span class="ph__desc">A ticket with 6 acceptance criteria — three checked with a linked commit SHA, two in progress, one flagged at risk.</span>
+        </div>
+      </div>
+      <div class="bento-cell bento-cell--dark">
+        <span class="cell-label">Risk surfacing</span>
+        <h3>See dependency risks and stalled PRs before they block shipping.</h3>
+        <p class="body-text">Flags stalled PRs, dependency risks, and drift from commitments before they become problems. Pushed to Slack or email when the risk threshold is crossed.</p>
+        <div class="ph ph--dark ph--sm">
+          <span class="ph__tag">Image &middot; Risk alert</span>
+          <span class="ph__desc">Slack message from Devplan: &ldquo;Risk identified on Auth Redesign. PR #482 stalled 22h. Dependency: auth-service v2. Scope increased 18%.&rdquo;</span>
+        </div>
+      </div>
+      <div class="bento-cell bento-cell--dark">
+        <span class="cell-label">Daily updates</span>
+        <h3>A project health update every day, generated from live signals.</h3>
+        <p class="body-text">Each morning, a plain-language update for every active project based on commits, meeting notes, and ticket movement from the previous 24 hours.</p>
+        <div class="ph ph--dark ph--sm">
+          <span class="ph__tag">Image &middot; Daily update card</span>
+          <span class="ph__desc">&ldquo;Payments v2&rdquo; card: 3 commits landed, 1 meeting summarized, 2 requirements newly satisfied, 1 blocker identified. Date stamped.</span>
+        </div>
+      </div>
+      <div class="bento-cell bento-cell--wide">
+        <span class="cell-label">Delivery confidence</span>
+        <h3>Dates calibrated from code intelligence, not gut feel.</h3>
+        <p class="body-text">Delivery timelines calibrated from historical delivery patterns and current activity. Not story points. Not estimates. A confidence score you can actually trust.</p>
+        <div class="ph ph--sm">
+          <span class="ph__tag">Image &middot; Delivery confidence</span>
+          <span class="ph__desc">Project timeline: &ldquo;Jun 14 delivery — 94% confidence&rdquo;, with a small graph of historical delivery accuracy.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">How it works</span></div>
+    <div class="steps reveal-stagger">
+      <div class="step"><div class="step__num">1</div><h3>Weaver reads your activity</h3><p>Commits, ticket moves, meeting notes, and Slack discussions tracked continuously.</p></div>
+      <div class="step"><div class="step__num">2</div><h3>Requirements checked, risks flagged</h3><p>Acceptance criteria matched against merged code. Blockers surfaced as they appear.</p></div>
+      <div class="step"><div class="step__num">3</div><h3>Status delivered daily</h3><p>Plain-language update per project every morning. Alerts sent in real time when risks cross a threshold.</p></div>
+    </div>
+    <div class="ph mt-32">
+      <span class="ph__tag">Image &middot; Flow diagram</span>
+      <span class="ph__icon"></span>
+      <span class="ph__desc">Horizontal flow: activity signals &gt; Weaver analysis &gt; two outputs (daily update + real-time alert).</span>
+    </div>
+  </div>
+</section>
+
+<!-- POWERED BY WEAVER -->
+<section class="section section--dark">
+  <div class="container">
+    <div class="measure">
+      <span class="eyebrow">Powered by Weaver</span>
+      <h3 style="font-size:1.6rem">Status from what actually happened, not what people reported.</h3>
+      <p class="body-text mt-16">Auto Project Status does not ask your team to fill in anything. It reads the signals your team already generates — commits, tickets, meetings — and turns them into structured, accurate project health.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RELATED -->
+<section class="section">
+  <div class="container">
+    <div class="section-head"><h2>Related features</h2></div>
+    <div class="related">
+      <a class="related-card" href="product-daily-pulse.html"><h3>Daily Pulse</h3><p>Project status surfaced in your morning briefing.</p><span class="arrow">Learn more</span></a>
+      <a class="related-card" href="product-ask-devplan.html"><h3>Ask Devplan</h3><p>Ask follow-up questions on any flagged risk.</p><span class="arrow">Learn more</span></a>
+      <a class="related-card" href="product-change-history.html"><h3>Change History</h3><p>Full history of how a project evolved.</p><span class="arrow">Learn more</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- BOTTOM CTA -->
+<section class="section section--dark cta">
+  <div class="container">
+    <h2>Status updates that write themselves.</h2>
+    <p class="sub">Setup takes less than 30 minutes.</p>
+    <div class="btn-row center"><a class="btn btn--ghost-light" href="coming-soon.html">Book a demo</a></div>
+  </div>
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script src="main.js?v=4"></script>
+</body>
+</html>

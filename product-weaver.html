@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Weaver — Devplan (Wireframe)</title>
+<link rel="stylesheet" href="styles.css?v=4" />
+</head>
+<body data-nav="product">
+
+<div id="site-nav"></div>
+
+<main>
+
+<!-- HERO -->
+<section class="hero hero--centered">
+  <div class="container">
+    <div class="hero__grid">
+      <div>
+        <span class="eyebrow">Weaver</span>
+        <h1>The knowledge graph that makes Devplan possible.</h1>
+        <p class="lead">Weaver is the intelligence engine behind Devplan. It continuously ingests delivery activity, product decisions, discussions, meetings, and code changes to maintain a real-time understanding of your organization.</p>
+        <div class="btn-row center"><a class="btn" href="coming-soon.html">Book a demo</a></div>
+      </div>
+    </div>
+    <!-- [MOTION: Hero graphic] single circle -->
+    <div class="ph ph--dark ph--tall mt-40">
+      <span class="ph__tag ph__tag--motion">Motion &middot; Weaver graph</span>
+      <div class="weaver-circle"><span>Weaver</span></div>
+      <span class="ph__desc">Turns code, conversations, tickets, docs, and company context into a continuously evolving map of your product, priorities, and execution. Inputs draw into the central Weaver node, which pulses, then lines draw out to each output one at a time (~3s).</span>
+    </div>
+  </div>
+</section>
+
+<!-- BENTO: WHAT WEAVER DOES -->
+<section class="section section--light">
+  <div class="container">
+    <div class="section-head measure">
+      <span class="eyebrow">What it does</span>
+      <h2>What Weaver does.</h2>
+    </div>
+    <div class="bento reveal-stagger">
+      <div class="bento-cell bento-cell--wide">
+        <span class="cell-label">Ingests signals</span>
+        <h3>Every commit, ticket, meeting, and discussion, continuously indexed.</h3>
+        <p class="body-text">Weaver connects to your existing tools and begins building context immediately. No migration. No manual tagging. It reads what your team already produces.</p>
+        <div class="tag-row">
+          <span class="tag">Commits &amp; PRs</span><span class="tag">Tickets &amp; specs</span><span class="tag">Meeting transcripts</span><span class="tag">Slack threads</span><span class="tag">Product docs</span>
+        </div>
+        <div class="ph ph--sm mt-8">
+          <span class="ph__tag">Image &middot; Ingestion diagram</span>
+          <span class="ph__desc">Tool logos with activity counts: &ldquo;GitHub: 142 commits indexed this week. Linear: 38 ticket updates. Slack: 91 messages captured. Zoom: 7 meeting transcripts.&rdquo;</span>
+        </div>
+      </div>
+      <div class="bento-cell bento-cell--dark">
+        <span class="cell-label">Maintains memory</span>
+        <h3>Context that compounds over time.</h3>
+        <p class="body-text">Unlike session-based AI that forgets everything when the conversation ends, Weaver maintains a persistent graph of your organization. The longer Devplan runs, the more useful it becomes.</p>
+        <div class="ph ph--dark ph--sm">
+          <span class="ph__tag">Image &middot; Memory vs session</span>
+          <span class="ph__desc">Two timelines — top: session-based AI resetting each conversation (blocks with gaps); bottom: Weaver, a continuous line that grows over time.</span>
+        </div>
+      </div>
+      <div class="bento-cell bento-cell--dark">
+        <span class="cell-label">Routes insight</span>
+        <h3>The right information to the right person at the right time.</h3>
+        <p class="body-text">Weaver does not just store information. It understands who needs what and routes it accordingly — a risk to the engineering manager, a customer signal to the PM, a launch risk to the exec.</p>
+        <div class="ph ph--dark ph--sm">
+          <span class="ph__tag">Image &middot; Routing diagram</span>
+          <span class="ph__desc">A single signal (a stalled PR) branching into three outputs: EM gets a risk alert, PM gets a daily pulse update, exec gets nothing (below threshold).</span>
+        </div>
+      </div>
+      <div class="bento-cell bento-cell--wide">
+        <span class="cell-label">Session-based AI comparison</span>
+        <h3>Claude and ChatGPT summarize. Weaver knows.</h3>
+        <p class="body-text">Generic AI tools are powerful but session-based. They cannot tell you what is actually happening across your product development because they have no persistent memory, no roadmap intent, no delivery history. Weaver does.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TECHNICAL DETAILS -->
+<section class="section">
+  <div class="container">
+    <div class="section-head measure"><span class="eyebrow">Under the hood</span><h2>Technical details.</h2></div>
+    <div class="techrows">
+      <div class="techrow"><h3>Confidence framework</h3><p>Weaver computes confidence levels mechanically from retrieval metadata, not from model self-assessment. HIGH confidence requires a 1:1 claim-to-source mapping. When confidence is low, Weaver says so.</p></div>
+      <div class="techrow"><h3>Entity normalization</h3><p>Weaver normalizes entities across tools so &ldquo;auth-service&rdquo; in GitHub, &ldquo;Auth Service&rdquo; in Linear, and &ldquo;the auth work&rdquo; in Slack all resolve to the same concept.</p></div>
+      <div class="techrow"><h3>Cross-system retrieval</h3><p>Queries pull from multiple tools simultaneously and join results at the entity level, not just by keyword match.</p></div>
+    </div>
+    <div class="ph mt-32">
+      <span class="ph__tag">Image &middot; Technical architecture</span>
+      <span class="ph__icon"></span>
+      <span class="ph__desc">Detailed node diagram: retrieval pipeline, entity normalization layer, confidence scoring, and output routing. For technically curious buyers.</span>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WEAVER POWERS -->
+<section class="section section--light">
+  <div class="container">
+    <div class="section-head"><h2>What Weaver powers.</h2></div>
+    <div class="related">
+      <a class="related-card" href="product-daily-pulse.html"><h3>Daily Pulse</h3><p>Personalized daily pulses per role.</p><span class="arrow">Learn more</span></a>
+      <a class="related-card" href="product-ask-devplan.html"><h3>Ask Devplan</h3><p>Natural language queries with citations.</p><span class="arrow">Learn more</span></a>
+      <a class="related-card" href="product-auto-project-status.html"><h3>Auto Project Status</h3><p>Automated project health and risk surfacing.</p><span class="arrow">Learn more</span></a>
+      <a class="related-card" href="product-change-history.html"><h3>Change History</h3><p>Complete product history, traceable to source.</p><span class="arrow">Learn more</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- BOTTOM CTA -->
+<section class="section section--dark cta">
+  <div class="container">
+    <h2>The intelligence layer your team has been missing.</h2>
+    <p class="sub">Setup takes less than 30 minutes.</p>
+    <div class="btn-row center"><a class="btn btn--ghost-light" href="coming-soon.html">Book a demo</a></div>
+  </div>
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script src="main.js?v=4"></script>
+</body>
+</html>
